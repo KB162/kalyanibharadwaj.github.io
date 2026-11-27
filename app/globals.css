@@ -1,27 +1,273 @@
-@import "tailwindcss";
 
-:root {
-  --background: #bdd5f7;
-  --foreground: #090909;
-}
- 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/*@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
-  */
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f3ee;
+  color: #242424;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 55px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+  border-bottom: 1px solid #d9d6ce;
+}
+
+.nav-logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-size: 12px;
+}
+
+.nav-links a,
+.hero-links a,
+.footer a {
+  transition: opacity 0.2s;
+}
+
+.nav-links a:hover,
+.hero-links a:hover,
+.footer a:hover {
+  opacity: 0.5;
+}
+
+.hero {
+  padding: 120px 0 130px;
+  border-bottom: 1px solid #d9d6ce;
+}
+
+.eyebrow,
+.section-heading,
+.project-category,
+.coming-soon {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #77746c;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(65px, 10vw, 112px);
+  font-weight: 500;
+  letter-spacing: -5px;
+  line-height: 1.02;
+  margin: 35px 0;
+}
+
+.dot {
+  color: #a18b6d;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  max-width: 540px;
+  margin-bottom: 15px;
+}
+
+.hero-description {
+  color: #77746c;
+  font-size: 14px;
+  max-width: 620px;
+}
+
+.hero-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+  font-size: 12px;
+}
+
+.primary-link {
+  background: #242424;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 2px;
+}
+
+.hero-links span {
+  color: #99958b;
+}
+
+.section {
+  padding: 75px 0;
+  border-bottom: 1px solid #d9d6ce;
+  scroll-margin-top: 30px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 35px;
+  border-bottom: 1px solid #d9d6ce;
+}
+
+.about-content,
+.writing-content {
+  padding-top: 40px;
+  max-width: 650px;
+}
+
+.about-content h2,
+.writing-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.about-content p,
+.writing-content p {
+  font-size: 14px;
+  color: #77746c;
+  margin-bottom: 15px;
+}
+
+.projects {
+  padding-top: 10px;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 55px 1fr 30px;
+  gap: 20px;
+  padding: 35px 0;
+  border-bottom: 1px solid #d9d6ce;
+  transition: padding 0.25s;
+}
+
+.project:hover {
+  padding-left: 8px;
+}
+
+.project-number,
+.project-arrow {
+  color: #99958b;
+  font-size: 13px;
+}
+
+.project-category {
+  font-size: 9px;
+  margin-bottom: 10px;
+}
+
+.project h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.project-description {
+  max-width: 650px;
+  color: #77746c;
+  font-size: 13px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.tags span {
+  border: 1px solid #d9d6ce;
+  padding: 4px 10px;
+  font-size: 10px;
+  color: #77746c;
+  border-radius: 20px;
+}
+
+.project-arrow {
+  text-align: right;
+  font-size: 18px;
+}
+
+.coming-soon {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 35px 0;
+  color: #99958b;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  main {
+    padding: 0 22px;
+  }
+
+  .nav {
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 230px;
+  }
+
+  .hero {
+    padding: 85px 0;
+  }
+
+  .hero h1 {
+    letter-spacing: -3px;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section-heading {
+    font-size: 9px;
+  }
+
+  .project {
+    grid-template-columns: 30px 1fr 15px;
+    gap: 10px;
+  }
+
+  .footer {
+    flex-wrap: wrap;
+  }
 }
