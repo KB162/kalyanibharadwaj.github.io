@@ -76,6 +76,20 @@ export default function Home() {
           <article className="project-card featured">
             <span className="project-number">01</span>
 
+            <h3>Adressing class Imbalance in Deepfake detection using Baseline ResNet-50 architecture and threshold optimisation</h3>
+            <p>
+              Standard deepfake detection approaches using CNN classifier like ResNet-50 often suffer from class imbalance with many systems achieving high perfromance on one class and failing on the other 
+              limiting their effectiveness in real-world deployment 
+              I made a enhanced Resnet-50 ensemble model that combines general-purpose model with a specialist model sensitive to non deepfake images and woth threshold optimisation to achieve balanced performance 
+            </p>
+            <Link href="/blog" className="text-link">
+          Follow the learning journey →
+        </Link>
+
+
+          
+
+
             <h3>Gas Transformer / Electronic Nose</h3>
 
             <p>
@@ -94,10 +108,6 @@ export default function Home() {
 
           <article className="project-card">
             <span className="project-number">02</span>
-
-             <h3>Building a deepfake detector</h3>  
-             <p>Building a deepfake detector on already existing ResNet-50 model to detect the deepfake images 
-             </p>
 
             <h3>Computer Vision Robot Car</h3>
 

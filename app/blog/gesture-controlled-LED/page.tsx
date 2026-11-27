@@ -14,6 +14,8 @@ export default function GestureControlledLED() {
 
       <h2>The Idea</h2>
 
+
+
       <p>
         I wanted to control a real LED using only hand gestures detected through
         my webcam.

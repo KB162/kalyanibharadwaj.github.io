@@ -10,7 +10,12 @@ export default function Blog() {
             Building a Gesture Controlled LED
            </Link>
         </li>
-         
+         <li>
+          <Link href="/blog/deepfakedetection">
+            Deepfake Detection In Imbalanced classess  
+           </Link>
+        </li>
+
         <li>
           <Link href="/blog/cs231n">
             Learnings from cs231n course by stanford 
