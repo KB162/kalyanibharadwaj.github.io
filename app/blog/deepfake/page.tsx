@@ -24,7 +24,7 @@ export default function deepfakedetector() {
         Where as the real-recall is at 4.5% and fake-recall is above 99.9%.
         This is the exact problem I addressed with ResNet-50 baseline architecture where the accuray is misleading and concealing the actual problem of real-image detection.
       </p>
-      <h3>Existing Related work</h3>
+      <h2>Existing Related work</h2>
       <p>
         CNN architectures like that of ResNet-50 and YOLO are important in identifying and labeling deepfakes due to their proven effectiveness in image classification and feature extraction
         Cnn are widely used in various computer vision application including deepfake detection. ResNet-50 with its architecture and Residual connections excels at identifying suble differences between authentic and manipulated images 
@@ -33,7 +33,25 @@ export default function deepfakedetector() {
         YOLO on the other hand is known for speed and accuracy in idenitifying the altered content. Integrating these archietctures makes robust model for identifying even subtle manipulations in the image . These models are often deployed using the ensemble approach
         this ensures we get best of both the architectures.
       </p>
-      
+
+      <h2>Model Architectures and Method </h2>
+      <p>
+        My goal was to compare different CNN architectures for frame level - spatial deepfake detection , we test both ResNet-50 and YOLO independently we get to observe their strength and limitations.
+        Why ResNet-50 and YOLO ? - 
+        Resnet is a deep residual network , is made for binary classifiaction where as YOLO in contrast is designed for fast and general object detetcion and classification.
+        Both the architectures were tested on CELEB-DF dataset , applying extensive preprocessing followed by training and evaluating them on key metrics - precision m recall , F1 score.
+        The models were given input at frame level , preprocessing pipeline based on OpenCV that extracts a fixed number of frames from each videos , standardises them , feeds them into the model , predictions are then made independently for each fram with no consideration to temporal changes 
+        Comparing the two , I aimed to isolate the contribution of model architecture in overall performance in deepfake detection.
+
+    
+        Initial baseline models of both ResNet-50 and YOLO - IMAGE OF BOTH
+
+      </p>
+
+      <h2>Baseline Resnet-50</h2>
+       I began with ResNet where I first tested the baseline architecture against the Imbalanced dataset and documented its performance - IMAGE 
+       
+
 
       <h2>Technologies</h2>
 
