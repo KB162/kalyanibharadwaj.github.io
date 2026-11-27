@@ -7,6 +7,7 @@ export default function deepfakedetector() {
 
       <hr />
        
+       <h2>Introduction</h2>
       <p>
         This was my second time applying the Computer Vision , Deeplearning , ML concepts explained in stanfords cs231n - Computer Vision course.
         My work addressess the imbalanced problem of dataset through ensemble architecture that combines training of a specialist model with extreme class weighting , class specific augmentation , layer freezing ,
@@ -23,7 +24,16 @@ export default function deepfakedetector() {
         Where as the real-recall is at 4.5% and fake-recall is above 99.9%.
         This is the exact problem I addressed with ResNet-50 baseline architecture where the accuray is misleading and concealing the actual problem of real-image detection.
       </p>
-      <h3></h3>
+      <h3>Existing Related work</h3>
+      <p>
+        CNN architectures like that of ResNet-50 and YOLO are important in identifying and labeling deepfakes due to their proven effectiveness in image classification and feature extraction
+        Cnn are widely used in various computer vision application including deepfake detection. ResNet-50 with its architecture and Residual connections excels at identifying suble differences between authentic and manipulated images 
+        making it effective for identifying deepfake images 
+
+        YOLO on the other hand is known for speed and accuracy in idenitifying the altered content. Integrating these archietctures makes robust model for identifying even subtle manipulations in the image . These models are often deployed using the ensemble approach
+        this ensures we get best of both the architectures.
+      </p>
+      
 
       <h2>Technologies</h2>
 
