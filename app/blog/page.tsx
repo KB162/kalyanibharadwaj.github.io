@@ -11,7 +11,7 @@ export default function Blog() {
            </Link>
         </li>
          <li>
-          <Link href="/blog/deepfakedetection">
+          <Link href="/blog/deepfake">
             Deepfake Detection In Imbalanced classess  
            </Link>
         </li>
