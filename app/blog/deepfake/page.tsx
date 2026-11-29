@@ -72,7 +72,15 @@ export default function deepfakedetector() {
         <li>4. Applied augmentation that exposed the model to broader range of variations of image to reduce overfitting.</li>
         <li>5. Ensemble model - predictions of main model were combined with the specialist model.</li>
       </p>
-
+      <h2>Dataset and Data Preprocessing </h2>
+      <p>
+       <li>I used the publically available CelebDF dataset, which corressponds to over 2 million individual video frames featuring 59 celebrities across genders , age groups and ethnic backgrounds.</li> 
+      <li>I extracted individual frames prior to feeding the data into the model, The original height and widhth of the image was maintained</li>
+      <li>Data augmentation was applied during training;The training set contained 623 real videos and 3947 fake videos, ratio of real and fake images is at 1 : 6.3 </li>
+      <li>each video was annotated with 0 for fake video and 1 for real.</li>
+      <li>The total dataset was split into 70/30/10 for training , validation and test respectively</li>
+      </p>
+      <></>
       <h2>Technologies</h2>
 
       <ul>
