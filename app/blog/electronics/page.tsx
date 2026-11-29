@@ -1,7 +1,7 @@
 export default function GestureControlledLED() {
   return (
     <main style={{ padding: "40px", maxWidth: "800px", margin: "auto" }}>
-      <h1>Learning Electrinics</h1>
+      <h1>Learning Electronics and Building a Robotic car using ESP32</h1>
 
       <p>DATE : June 28, 2026</p>
 
@@ -49,7 +49,7 @@ export default function GestureControlledLED() {
       <h2>What I Learned</h2>
 
       <p>
-        The hands on experience helped me understand electronics better 
+        The hands on experience helped me understand electronics better and get indepth knowledge on how the hardware works.
       </p>
     </main>
   );
