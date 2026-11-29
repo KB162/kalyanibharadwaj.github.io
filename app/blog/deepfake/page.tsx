@@ -48,18 +48,18 @@ export default function deepfakedetector() {
       </p>
 
       <h2>Baseline Resnet-50</h2>
-       I began with ResNet where I first tested the baseline architecture against the Imbalanced dataset and documented its performance - IMAGE 
+       <li>I began with ResNet where I first tested the baseline architecture against the Imbalanced dataset and documented its performance - IMAGE .</li>
     
       <h2>Enhanced ResNet-50 Architecture</h2>
-      <p>Enhanced Resnect architecture uses several improvements to address the imbalance problem - use of fully connected layers , batch normalisation and dropout. Layer freezing was also used to preserve the low level features such as edges and textures
-        and fine tuned the later layers of the model that is used for more complex patterns.
+      <p><li>Enhanced Resnect architecture uses several improvements to address the imbalance problem - use of fully connected layers , batch normalisation and dropout. Layer freezing was also used to preserve the low level features such as edges and textures
+        and fine tuned the later layers of the model that is used for more complex patterns.</li>
       </p>
 
        <h2>Specialist model training and Ensemble</h2>
        <p>
-        My goal was to make the model so skewed that it becomes good at detecting the minority class that is real-class even at the cost of poorly detecting the majority class - fake-class 
-        The model has same architecture and layer freezing as the general model , to make it better at detecting the minority class I added extreme class weighting , w-real = fake_count / real_count and multiplied this with some amplification factor which was tested emperically. 
-        The ensemble fuses the output of the general model and the specialist model this helps us to improve the real-recall but not at the cost of accuracyy or fake-recall. 
+        <li>My goal was to make the model so skewed that it becomes good at detecting the minority class that is real-class even at the cost of poorly detecting the majority class - fake-class. </li>
+        <li>The model has same architecture and layer freezing as the general model , to make it better at detecting the minority class I added extreme class weighting , w-real = fake_count / real_count and multiplied this with some amplification factor which was tested emperically. </li>
+        <li>The ensemble fuses the output of the general model and the specialist model this helps us to improve the real-recall but not at the cost of accuracyy or fake-recall. </li>
 
        </p>
 
