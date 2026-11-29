@@ -8,14 +8,34 @@ export default function GestureControlledLED() {
       <hr />
 
       <p>
-        I developed interest in robotics and hence decided to learn about it all by myself through internet
+        I developed interest in robotics and decided to learn about it all by myself using internet.
       </p>
 
       <h2>The Idea</h2>
 
       <p>
-        so i did a built small electronic circuit using breadboard and arduino uno
+        So I started by building small electronic circuit using breadboard and arduino uno and eventually learnt to use different sensors and different components involved in a circuit.
       </p>
+
+      <h2>Building a small robotic car using ESP32 </h2>
+      <p>I an about two months of learning electronics . I made my first robotic car using ESP32 </p>
+
+      <h2>Here is my car !</h2>
+      <video
+  controls
+  playsInline
+  style={{
+    width: "100%",
+    maxWidth: "750px",
+    borderRadius: "8px",
+    margin: "24px 0",
+  }}
+>
+  <source
+    src="/videos/electronics-demo.mp4"
+    type="video/mp4"
+  />
+</video>
 
       <h2>Technologies</h2>
 

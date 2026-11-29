@@ -9,8 +9,8 @@ export default function deepfakedetector() {
        
        <h2>Introduction</h2>
       <p>
-        This was my second time applying the Computer Vision , Deeplearning , ML concepts explained in stanfords cs231n - Computer Vision course.
-        My work addressess the imbalanced problem of dataset through ensemble architecture that combines training of a specialist model with extreme class weighting , class specific augmentation , layer freezing ,
+        This was my second time applying the Computer Vision , Deep Learning , ML concepts explained in stanford's cs231n - Computer Vision course.
+        My work addressess the Imbalanced problem of dataset through ensemble architecture that combines training of a specialist model with extreme class weighting , class specific augmentation , layer freezing ,
         combining the prediction of general and specialist model and finally threshold optimisation.
       </p>
 
