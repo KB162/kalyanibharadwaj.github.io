@@ -66,11 +66,11 @@ export default function deepfakedetector() {
 
       <h2>Some strategies that helped -</h2>
       <p>Some strategies that helped in both performance and generalisation -
-        1. Applied layer freezing - to preserve the low-level feaatures learned from the pretraining,specifically - layer 1 and layer 2 .
-        2. Incorporated weighted sampling using WeightedRandomSampler which ensured that every mini batch during training had balanced distribution of real and fake images.
-        3. Used Haar face detection with 0.3 and 10 crops for the real image and 2 for the fake images from the Celeb-DF dataset videos.
-        4. Applied augmentation that exposed the model to broader range of variations of image to reduce overfitting.
-        5. Ensemble model - predictions of main model were combined with the specialist model.
+        <li>1. Applied layer freezing - to preserve the low-level feaatures learned from the pretraining,specifically - layer 1 and layer 2 .</li>
+        <li>2. Incorporated weighted sampling using WeightedRandomSampler which ensured that every mini batch during training had balanced distribution of real and fake images.</li>
+        <li>3. Used Haar face detection with 0.3 and 10 crops for the real image and 2 for the fake images from the Celeb-DF dataset videos.</li>
+        <li>4. Applied augmentation that exposed the model to broader range of variations of image to reduce overfitting.</li>
+        <li>5. Ensemble model - predictions of main model were combined with the specialist model.</li>
       </p>
 
       <h2>Technologies</h2>
