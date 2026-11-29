@@ -32,7 +32,7 @@ export default function GestureControlledLED() {
   }}
 >
   <source
-    src="/videos/roboticcar.mp4"
+    src="public/videos/roboticcar.mp4"
     type="video/mp4"
   />
 </video>

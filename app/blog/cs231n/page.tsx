@@ -1,7 +1,7 @@
 export default function cs231stanford() {
   return (
     <main style={{ padding: "40px", maxWidth: "800px", margin: "auto" }}>
-      <h1>learning computer vision</h1>
+      <h1>Learning computer vision - CS231n</h1>
 
       <p>DATE : June 27, 2026</p>
 
@@ -9,7 +9,7 @@ export default function cs231stanford() {
 
       <p>
         <li>This was my first time learning something from the free courses offerrd by stanford -
-        Computer Vision, CS231.</li>
+        Computer Vision, CS231n.</li>
         <li>The course was taught by  feifei li and offered detail explainations on various Neural Networks</li>  
       </p>
 
