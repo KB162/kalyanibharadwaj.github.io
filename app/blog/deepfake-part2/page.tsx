@@ -1,36 +1,61 @@
 export default function deepfakedetector() {
   return (
     <main style={{ padding: "40px", maxWidth: "800px", margin: "auto" }}>
-      <h1>Adresssing Class Imbalance in Deepfake Detection using ResNet-50 and threshold optimisation</h1>
+      <h1>Adresssing Class Imbalance in Deepfake Detection using ResNet-50 and threshold optimisation - Part II</h1>
 
       <p>DATE : Nov 30, 2026</p>
 
       <hr />
        
-       <h2></h2>
+       <h2>This is a continuation of The part I</h2>
       <p>
-        This was my second time applying the Computer Vision , Deep Learning , ML concepts explained in stanford's cs231n - Computer Vision course.
-        My work addressess the Imbalanced problem of dataset through ensemble architecture that combines training of a specialist model with extreme class weighting , class specific augmentation , layer freezing ,
-        combining the prediction of general and specialist model and finally threshold optimisation.
+        In the part I we were done with data preprocessing
       </p>
 
-      <h2>The Exact Problem - </h2>
-
-      <p>
-        <li>When we train any model we assume that the dataset should be balanced, that is in case of deepfake detection we assume that out of 100 images 50 would be real and 50 would be fake .</li>
-        <li>The model sees 1:1 ratio during training of the model which is an ideal situation and hence unsuitable for deployment in real world.</li>
-        <li>The existing ResNet-50 model performed well when trained on balanced dataset but when trained on imbalanced dataset it achieved high performance in one class while failing to detect the other class.</li>
-        <li>If the dataset has 10,000 images with 9,000 fake images and 1,000 real images the accuracy still comes out to be 90% as even if the model predicts "fake" each time the accuracy remains 90%.</li>
-        <li>Where as the real-recall is at 4.5% and fake-recall is above 99.9%.</li>
-        <li>This is the exact problem I addressed with ResNet-50 baseline architecture where the accuray is misleading and concealing the actual problem of real-image detection.</li>
+      <h2>Baseline training setup - ResNet-50 </h2>
+      <p><li>Some baseline training configuration to make an effective model - Stochastic Gradient Descent (SGD) was used as the optimizer with momentum of 0.9 and weight decay of 1 x 10^-4 to mitiagte overfitting .</li>
+        <li>The learning rate was initialised at 0.0005 and scheduled to be reduced overtime using StepLR scheduler</li>
+        <li>For the loss function - CrossEntropyLoss was used with class weights set to [1.5,0.8]. </li>
+         <li>To reduce overfitting variety of data augmentation techniques were applied like -  resizing , random cropping , horizontal flipping , rotation , color jittering</li>
+          
       </p>
-      <h2>Existing Related work</h2>
+
+      
+      <h2>Model progression Recorded - </h2>
       <p>
-        <li>CNN architectures like that of ResNet-50 and YOLO are important in identifying and labeling deepfakes due to their proven effectiveness in image classification and feature extraction</li>
-        <li>CNN are widely used in various computer vision application including deepfake detection. ResNet-50 with its architecture and Residual connections excels at identifying suble differences between authentic and manipulated images 
-        making it effective for identifying deepfake images </li>
-        <li>YOLO on the other hand is known for speed and accuracy in idenitifying the altered content. Integrating these archietctures makes robust model for identifying even subtle manipulations in the image . These models are often deployed using the ensemble approach
-        this ensures we get best of both the architectures.</li>
+        const rows = [
+  ["Baseline ResNet-50", "Standard Cross-Entropy; plain shuffling", "86.9%", "4.5%", "99.9%"],
+  ["V2 Model", "Added WeightedRandomSampler (1/N_c)", "88.2%", "14.6%", "99.8%"],
+  ["V3 Model", "Weighted sampling + early layer freezing", "87.9%", "13.5%", "99.6%"],
+  ["V4 Model", "Weighted sampling + standard loss weighting", "88.2%", "17.98%", "99.3%"],
+  ["V5 Model", "V4 + 20 epochs; LR decay (0.001 → 0.0005)", "88.28%", "24.16%", "99.01%"],
+  ["V5 Improved", "25 epochs; reduced LR (0.0002)", "87.89%", "28.09%", "99.4%"],
+  ["Specialist Model", "Amplified loss weight (20x, w_real=126.7)", "88.83%", "32.02%", "99.1%"],
+];
+
+<div style={{ overflowX: "auto" }}>
+  <table style={{ borderCollapse: "collapse", width: "100%" }}>
+    <caption style={{ fontWeight: "bold", marginBottom: 8 }}>
+      Table 2: Iterative Model Progression Metrics (Validation Set)
+    </caption>
+    <thead>
+      <tr>
+        {["Iteration Version", "Technical Modifications", "Accuracy", "Real Recall", "Fake Recall"].map((h) => (
+          <th key={h} style={{ textAlign: "left", padding: 8, borderBottom: "2px solid #999" }}>{h}</th>
+        ))}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((r) => (
+        <tr key={r[0]}>
+          {r.map((cell, i) => (
+            <td key={i} style={{ padding: 8, borderBottom: "1px solid #ddd" }}>{cell}</td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
       </p>
 
       <h2>Model Architectures and Method </h2>
