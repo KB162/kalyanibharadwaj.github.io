@@ -1,4 +1,4 @@
-
+import Link from "next/link";
 export default function deepfakedetector() {
   return (
     <main style={{ padding: "40px", maxWidth: "800px", margin: "auto" }}>
@@ -85,8 +85,11 @@ export default function deepfakedetector() {
       <p>PUT IMAGE </p>
 
       <h2>For the rest check out the second part!</h2>
-
-      <h2></h2>
+      
+      <p style={{ marginTop: 32 }}>
+        <Link href="/blog/deepfake-part2">Next: Part II </Link>
+      </p>
+     
       <h2>Technologies</h2>
 
       <ul>

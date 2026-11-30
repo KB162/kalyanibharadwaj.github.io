@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const border = "rgba(128, 128, 128, 0.5)";
 
 function DataTable({
@@ -167,7 +169,7 @@ export default function DeepfakePart2() {
           ["V5 + Specialist", "0.50 (Default)", "28.1%", "95.0%", "47.2%"],
           ["V5 + Specialist", "0.39 (Tuned)", "41.6%", "89.9%", "39.4%"],
           ["V3 + Specialist", "0.50 (Default)", "18.0%", "99.3%", "80.0%"],
-          ["V3 + Specialist", "0.09 (Tuned)", "48.3%", "89.9%", "43.0%"],
+          ["V3 + Specialist", "0.09 (Optimized)", "48.3%", "89.9%", "43.0%"],
         ]}
       />
 
@@ -189,6 +191,10 @@ export default function DeepfakePart2() {
         <li>Augmentation that exposed the model to a broader range of image variations.</li>
         <li>An ensemble that combined the main model with the specialist model.</li>
       </ol>
+
+      <p style={{ marginTop: 32 }}>
+        <Link href="/blog/deepfake-part3">Next: Part III - test results, ablation and conclusion</Link>
+      </p>
 
       <h2>Technologies</h2>
       <ul>
