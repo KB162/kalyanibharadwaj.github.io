@@ -20,6 +20,11 @@ export default function Blog() {
             Deepfake Detection In Imbalanced classess - Part II
            </Link>
         </li>
+        <li>
+        <Link href="/blog/deepfake-part3">
+            Deepfake Detection In Imbalanced classess - Part II
+           </Link>
+        </li>
 
         <li>
           <Link href="/blog/cs231n">
