@@ -1,3 +1,4 @@
+
 export default function deepfakedetector() {
   return (
     <main style={{ padding: "40px", maxWidth: "800px", margin: "auto" }}>
@@ -83,7 +84,7 @@ export default function deepfakedetector() {
       <h2>Enhanced FC layer </h2>
       <p>PUT IMAGE </p>
 
-      <h2></h2>
+      <h2>For the rest check out the second part!</h2>
 
       <h2></h2>
       <h2>Technologies</h2>
@@ -95,13 +96,6 @@ export default function deepfakedetector() {
         <li>MediaPipe</li>
         
       </ul>
-
-      <h2>What I Learned</h2>
-
-      <p>
-        This project taught me how computer vision can be used for recognising objects and hence help build autonomous systems 
-       
-      </p>
     </main>
   );
 }
