@@ -37,6 +37,11 @@ export default function Blog() {
              Learning Electronics 
            </Link>
         </li>
+        <li>
+          <Link href="/blog/electronics">
+             GasMixture - Research
+           </Link>
+        </li>
   
 
       </ul>

@@ -245,6 +245,10 @@ export default function Home() {
               How can we build an electronic nose that can generalise
               from raw sensor signals to unseen gas mixtures?
             </p>
+            <Link href="/blog/ElectronicNose" className="text-link">
+            Research-
+          </Link>
+
           </div>
         </div>
       </section>
